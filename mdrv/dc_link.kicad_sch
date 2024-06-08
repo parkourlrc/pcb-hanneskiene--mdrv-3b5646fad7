@@ -940,6 +940,27 @@
 		)
 		(uuid "ff66614c-5ebf-4933-a956-77bf72135eed")
 	)
+	(text "10u 1210 also available"
+		(exclude_from_sim no)
+		(at 201.676 83.566 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b81558d8-21fb-4e74-b324-18fb69932e0d")
+	)
+	(text "EKZN630ELL331MJ25S are 10mm 330u\nEKZN630ELL681MK30S are 12.5mm 680u"
+		(exclude_from_sim no)
+		(at 189.23 74.422 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dd588ab0-3fa1-4a1c-9d87-31d79e78b6ce")
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 137.16 102.87 0)
@@ -959,7 +980,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "4u7"
 			(at 140.97 104.775 0)
 			(effects
 				(font
@@ -987,6 +1008,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 137.16 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PartNo" "GRM32DL8EL475KE07"
+			(at 137.16 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "100V"
 			(at 137.16 102.87 0)
 			(effects
 				(font
@@ -1029,7 +1068,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "4u7"
 			(at 161.29 75.565 0)
 			(effects
 				(font
@@ -1057,6 +1096,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 157.48 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PartNo" "GRM32DL8EL475KE07"
+			(at 157.48 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "100V"
 			(at 157.48 73.66 0)
 			(effects
 				(font
@@ -1099,7 +1156,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "4u7"
 			(at 161.29 104.775 0)
 			(effects
 				(font
@@ -1127,6 +1184,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 157.48 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PartNo" "GRM32DL8EL475KE07"
+			(at 157.48 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "100V"
 			(at 157.48 102.87 0)
 			(effects
 				(font
@@ -1301,7 +1376,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "4u7"
 			(at 151.13 75.565 0)
 			(effects
 				(font
@@ -1329,6 +1404,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 147.32 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PartNo" "GRM32DL8EL475KE07"
+			(at 147.32 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "100V"
 			(at 147.32 73.66 0)
 			(effects
 				(font
@@ -1371,7 +1464,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized"
+		(property "Value" "330u"
 			(at 182.88 103.886 0)
 			(effects
 				(font
@@ -1399,6 +1492,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 179.07 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "63V"
+			(at 179.07 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PartNo" "EKZN630ELL331MJ25S"
 			(at 179.07 102.87 0)
 			(effects
 				(font
@@ -1441,7 +1552,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "4u7"
 			(at 120.65 104.775 0)
 			(effects
 				(font
@@ -1469,6 +1580,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 116.84 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PartNo" "GRM32DL8EL475KE07"
+			(at 116.84 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "100V"
 			(at 116.84 102.87 0)
 			(effects
 				(font
@@ -1577,7 +1706,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "4u7"
 			(at 140.97 75.565 0)
 			(effects
 				(font
@@ -1605,6 +1734,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 137.16 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PartNo" "GRM32DL8EL475KE07"
+			(at 137.16 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "100V"
 			(at 137.16 73.66 0)
 			(effects
 				(font
@@ -1647,7 +1794,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized"
+		(property "Value" "330u"
 			(at 182.88 74.676 0)
 			(effects
 				(font
@@ -1683,7 +1830,16 @@
 				(hide yes)
 			)
 		)
-		(property "PartNo" "860020778022"
+		(property "PartNo" "EKZN630ELL331MJ25S"
+			(at 179.07 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "63V"
 			(at 179.07 73.66 0)
 			(effects
 				(font
@@ -1726,7 +1882,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "4u7"
 			(at 130.81 75.565 0)
 			(effects
 				(font
@@ -1754,6 +1910,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 127 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PartNo" "GRM32DL8EL475KE07"
+			(at 127 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "100V"
 			(at 127 73.66 0)
 			(effects
 				(font
@@ -1796,7 +1970,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "4u7"
 			(at 151.13 104.775 0)
 			(effects
 				(font
@@ -1824,6 +1998,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 147.32 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PartNo" "GRM32DL8EL475KE07"
+			(at 147.32 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "100V"
 			(at 147.32 102.87 0)
 			(effects
 				(font
@@ -1866,7 +2058,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "4u7"
 			(at 120.65 75.565 0)
 			(effects
 				(font
@@ -1894,6 +2086,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 116.84 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PartNo" "GRM32DL8EL475KE07"
+			(at 116.84 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "100V"
 			(at 116.84 73.66 0)
 			(effects
 				(font
@@ -1936,7 +2146,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "4u7"
 			(at 130.81 104.775 0)
 			(effects
 				(font
@@ -1964,6 +2174,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 127 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PartNo" "GRM32DL8EL475KE07"
+			(at 127 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "100V"
 			(at 127 102.87 0)
 			(effects
 				(font
@@ -2072,7 +2300,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "4u7"
 			(at 171.45 104.775 0)
 			(effects
 				(font
@@ -2100,6 +2328,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 167.64 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PartNo" "GRM32DL8EL475KE07"
+			(at 167.64 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "100V"
 			(at 167.64 102.87 0)
 			(effects
 				(font
@@ -2142,7 +2388,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "4u7"
 			(at 171.45 75.565 0)
 			(effects
 				(font
@@ -2170,6 +2416,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 167.64 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PartNo" "GRM32DL8EL475KE07"
+			(at 167.64 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "100V"
 			(at 167.64 73.66 0)
 			(effects
 				(font

@@ -581,7 +581,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k4"
+		(property "Value" "100k"
 			(at 151.13 92.075 0)
 			(effects
 				(font
@@ -609,6 +609,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 148.59 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
 			(at 148.59 90.17 0)
 			(effects
 				(font
@@ -716,7 +725,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k4"
+		(property "Value" "3k3"
 			(at 151.13 103.505 0)
 			(effects
 				(font
@@ -744,6 +753,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 148.59 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
 			(at 148.59 101.6 0)
 			(effects
 				(font
@@ -814,6 +832,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 158.75 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
 			(at 158.75 101.6 0)
 			(effects
 				(font

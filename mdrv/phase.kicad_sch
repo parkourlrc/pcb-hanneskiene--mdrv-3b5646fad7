@@ -2050,16 +2050,15 @@
 		)
 		(uuid "f8af874e-5cab-4bd4-a1c6-40afe8954782")
 	)
-	(text "GRM32EC72A106KE05L"
+	(text "500u for lower loss"
 		(exclude_from_sim no)
-		(at 81.28 80.01 0)
+		(at 167.894 94.996 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
 		)
-		(uuid "033d4ac2-74a9-49b7-b51e-1fc5e016baba")
+		(uuid "47682c81-1a2b-47da-813d-a90707097d8a")
 	)
 	(label "sn"
 		(at 119.38 151.13 0)
@@ -2291,7 +2290,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "100n"
 			(at 144.78 141.605 0)
 			(effects
 				(font
@@ -2319,6 +2318,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 140.97 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
 			(at 140.97 139.7 0)
 			(effects
 				(font
@@ -2405,6 +2413,24 @@
 				(hide yes)
 			)
 		)
+		(property "Rating" ""
+			(at 137.16 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PartNo" "NVMTSC1D3N08M7"
+			(at 137.16 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "e38476ce-4a65-434e-9b4b-26eed4dfd2df")
 		)
@@ -2478,6 +2504,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 137.16 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
+			(at 137.16 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PartNo" "NVMTSC1D3N08M7"
 			(at 137.16 96.52 0)
 			(effects
 				(font
@@ -2604,7 +2648,7 @@
 				)
 			)
 		)
-		(property "Value" "HIP2100_SOIC"
+		(property "Value" "NCV51511"
 			(at 100.33 134.62 0)
 			(effects
 				(font
@@ -2622,7 +2666,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "http://www.intersil.com/content/dam/Intersil/documents/hip2/hip2100.pdf"
+		(property "Datasheet" "~"
 			(at 100.33 160.02 0)
 			(effects
 				(font
@@ -2632,6 +2676,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 100.33 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
+			(at 100.33 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PartNo" "NCV51511PDR2G"
 			(at 100.33 146.05 0)
 			(effects
 				(font
@@ -2699,7 +2761,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "4R7"
 			(at 128.27 106.68 90)
 			(effects
 				(font
@@ -2726,6 +2788,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 128.27 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
 			(at 128.27 109.22 0)
 			(effects
 				(font
@@ -2776,7 +2847,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "100k"
 			(at 205.74 127.635 0)
 			(effects
 				(font
@@ -2804,6 +2875,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 203.2 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
 			(at 203.2 125.73 0)
 			(effects
 				(font
@@ -3002,7 +3082,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "1n"
 			(at 187.96 141.605 0)
 			(effects
 				(font
@@ -3030,6 +3110,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 184.15 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
 			(at 184.15 139.7 0)
 			(effects
 				(font
@@ -3080,7 +3169,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "1n"
 			(at 217.17 140.335 0)
 			(effects
 				(font
@@ -3108,6 +3197,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 213.36 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
 			(at 213.36 138.43 0)
 			(effects
 				(font
@@ -3158,7 +3256,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "2u2"
 			(at 120.65 144.145 0)
 			(effects
 				(font
@@ -3186,6 +3284,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 116.84 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "50V"
 			(at 116.84 142.24 0)
 			(effects
 				(font
@@ -3235,7 +3342,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "680R"
 			(at 177.8 130.81 90)
 			(effects
 				(font
@@ -3262,6 +3369,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 177.8 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
 			(at 177.8 133.35 0)
 			(effects
 				(font
@@ -3312,7 +3428,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "2u2"
 			(at 82.55 147.955 0)
 			(effects
 				(font
@@ -3340,6 +3456,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 78.74 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "50V"
 			(at 78.74 146.05 0)
 			(effects
 				(font
@@ -3463,7 +3588,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "1m"
 			(at 160.02 100.33 90)
 			(effects
 				(font
@@ -3490,6 +3615,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 160.02 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "1%"
+			(at 160.02 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PartNo" "CSI2H-3920R-1L00F"
 			(at 160.02 102.87 0)
 			(effects
 				(font
@@ -3613,7 +3756,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "4R7"
 			(at 128.27 93.98 90)
 			(effects
 				(font
@@ -3640,6 +3783,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 128.27 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
 			(at 128.27 96.52 0)
 			(effects
 				(font
@@ -3764,7 +3916,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "3k3"
 			(at 205.74 140.335 0)
 			(effects
 				(font
@@ -3792,6 +3944,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 203.2 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
 			(at 203.2 138.43 0)
 			(effects
 				(font
@@ -3860,7 +4021,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/AD8418.pdf"
+		(property "Datasheet" "~"
 			(at 176.53 151.13 0)
 			(effects
 				(font
@@ -3870,6 +4031,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 160.02 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
+			(at 160.02 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PartNo" "AD8418BRMZ "
 			(at 160.02 133.35 0)
 			(effects
 				(font

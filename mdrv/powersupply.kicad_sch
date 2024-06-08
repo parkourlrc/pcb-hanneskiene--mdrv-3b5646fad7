@@ -2533,6 +2533,16 @@
 		)
 		(uuid "ef1f5c9a-c9e6-4c62-928a-69836b6140a5")
 	)
+	(text "R1 = R2((VOUT / 0.765 V) - 1)"
+		(exclude_from_sim no)
+		(at 117.856 50.292 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d910efb1-be32-4aff-8df3-6c5295c91055")
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 203.2 97.79 180)
@@ -2551,7 +2561,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k4"
+		(property "Value" "10k"
 			(at 205.74 99.695 0)
 			(effects
 				(font
@@ -2579,6 +2589,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 203.2 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
 			(at 203.2 97.79 0)
 			(effects
 				(font
@@ -2621,7 +2640,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "2u2"
 			(at 53.34 89.535 0)
 			(effects
 				(font
@@ -2649,6 +2668,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 49.53 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "100V"
 			(at 49.53 87.63 0)
 			(effects
 				(font
@@ -2709,7 +2737,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2842-q1.pdf"
+		(property "Datasheet" "~"
 			(at 162.56 83.82 0)
 			(effects
 				(font
@@ -2719,6 +2747,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 165.1 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
+			(at 165.1 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PartNo" "LV2862YDDCR"
 			(at 165.1 86.36 0)
 			(effects
 				(font
@@ -2789,7 +2835,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "http://ww1.microchip.com/downloads/en/devicedoc/22056b.pdf"
+		(property "Datasheet" "~"
 			(at 242.57 80.01 0)
 			(effects
 				(font
@@ -2799,6 +2845,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 242.57 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
+			(at 242.57 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PartNo" "MCP1825S"
 			(at 242.57 86.36 0)
 			(effects
 				(font
@@ -2844,7 +2908,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "2u2"
 			(at 146.05 92.075 0)
 			(effects
 				(font
@@ -2872,6 +2936,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 142.24 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "50V"
 			(at 142.24 90.17 0)
 			(effects
 				(font
@@ -2980,7 +3053,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "57k6"
+		(property "Value" "55k"
 			(at 205.74 92.075 0)
 			(effects
 				(font
@@ -3008,6 +3081,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 203.2 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
 			(at 203.2 90.17 0)
 			(effects
 				(font
@@ -3068,7 +3150,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2842-q1.pdf"
+		(property "Datasheet" "~"
 			(at 69.85 81.28 0)
 			(effects
 				(font
@@ -3078,6 +3160,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 72.39 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
+			(at 72.39 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PartNo" "LV2862YDDCR"
 			(at 72.39 83.82 0)
 			(effects
 				(font
@@ -3131,7 +3231,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "10u"
 			(at 233.68 95.25 0)
 			(effects
 				(font
@@ -3159,6 +3259,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 231.14 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "25V"
 			(at 231.14 93.98 0)
 			(effects
 				(font
@@ -3201,7 +3310,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "10u"
 			(at 267.97 93.345 0)
 			(effects
 				(font
@@ -3229,6 +3338,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 264.16 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "25V"
 			(at 264.16 91.44 0)
 			(effects
 				(font
@@ -3271,7 +3389,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "~MBR1H100SFT3G"
+		(property "Value" "NRVB2H100SFT3G"
 			(at 92.71 90.4875 90)
 			(effects
 				(font
@@ -3299,6 +3417,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 90.17 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PartNo" "NRVB2H100SFT3G"
+			(at 90.17 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
 			(at 90.17 88.9 0)
 			(effects
 				(font
@@ -3538,7 +3674,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "0R"
 			(at 36.83 78.74 90)
 			(effects
 				(font
@@ -3565,6 +3701,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 36.83 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
 			(at 36.83 81.28 0)
 			(effects
 				(font
@@ -3607,7 +3752,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "88k7"
+		(property "Value" "147k"
 			(at 113.03 89.535 0)
 			(effects
 				(font
@@ -3635,6 +3780,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 110.49 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
 			(at 110.49 87.63 0)
 			(effects
 				(font
@@ -3676,7 +3830,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "6k04"
+		(property "Value" "10k"
 			(at 113.03 98.425 0)
 			(effects
 				(font
@@ -3704,6 +3858,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 110.49 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
 			(at 110.49 96.52 0)
 			(effects
 				(font
@@ -3812,7 +3975,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "10u"
 			(at 223.52 95.885 0)
 			(effects
 				(font
@@ -3840,6 +4003,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 219.71 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "25V"
 			(at 219.71 93.98 0)
 			(effects
 				(font
@@ -3882,7 +4054,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "10u"
 			(at 257.81 93.345 0)
 			(effects
 				(font
@@ -3910,6 +4082,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 254 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "25V"
 			(at 254 91.44 0)
 			(effects
 				(font
@@ -4017,7 +4198,7 @@
 				)
 			)
 		)
-		(property "Value" "27u ~MSS7341T-273MLB "
+		(property "Value" "33u"
 			(at 96.52 82.55 90)
 			(effects
 				(font
@@ -4044,6 +4225,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 96.52 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PartNo" "7447789133"
+			(at 96.52 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
 			(at 96.52 83.82 0)
 			(effects
 				(font
@@ -4086,7 +4285,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "~MBR1H100SFT3G"
+		(property "Value" "NRVB2H100SFT3G"
 			(at 185.42 93.0275 90)
 			(effects
 				(font
@@ -4114,6 +4313,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 182.88 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PartNo" "NRVB2H100SFT3G"
+			(at 182.88 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
 			(at 182.88 91.44 0)
 			(effects
 				(font
@@ -4155,7 +4372,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "2u2"
 			(at 123.19 93.345 0)
 			(effects
 				(font
@@ -4183,6 +4400,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 119.38 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "50V"
 			(at 119.38 91.44 0)
 			(effects
 				(font
@@ -4225,7 +4451,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "2u2"
 			(at 133.35 93.345 0)
 			(effects
 				(font
@@ -4253,6 +4479,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 129.54 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "50V"
 			(at 129.54 91.44 0)
 			(effects
 				(font
@@ -4331,6 +4566,15 @@
 				(hide yes)
 			)
 		)
+		(property "Rating" ""
+			(at 182.88 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "09340ac8-a3f0-4e82-bd8d-97a3dbe27962")
 		)
@@ -4364,7 +4608,7 @@
 				)
 			)
 		)
-		(property "Value" "27u ~MSS7341T-273MLB "
+		(property "Value" "33u"
 			(at 189.23 85.09 90)
 			(effects
 				(font
@@ -4391,6 +4635,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 189.23 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PartNo" "7447789133"
+			(at 189.23 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
 			(at 189.23 86.36 0)
 			(effects
 				(font
@@ -4469,6 +4731,15 @@
 				(hide yes)
 			)
 		)
+		(property "Rating" ""
+			(at 41.91 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "dfb45de1-e3a4-49ba-b05b-74d0be4bdc8f")
 		)
@@ -4531,6 +4802,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 90.17 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
 			(at 90.17 80.01 0)
 			(effects
 				(font

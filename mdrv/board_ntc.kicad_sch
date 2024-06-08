@@ -907,7 +907,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k4"
+		(property "Value" "10k"
 			(at 157.48 92.075 0)
 			(effects
 				(font
@@ -935,6 +935,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 154.94 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
 			(at 154.94 90.17 0)
 			(effects
 				(font
@@ -1079,6 +1088,15 @@
 				(hide yes)
 			)
 		)
+		(property "Rating" ""
+			(at 142.24 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "fdbd3dfe-3d08-4ae0-ae0e-df4f9488a7da")
 		)
@@ -1113,7 +1131,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Thermistor_NTC"
+		(property "Value" "10k"
 			(at 157.48 100.0125 0)
 			(effects
 				(font
@@ -1141,6 +1159,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 154.94 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" ""
 			(at 154.94 97.79 0)
 			(effects
 				(font
