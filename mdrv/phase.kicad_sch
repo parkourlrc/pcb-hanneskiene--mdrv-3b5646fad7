@@ -4,6 +4,11 @@
 	(generator_version "8.0")
 	(uuid "23822851-9c88-4265-8562-bf9b7b69d8aa")
 	(paper "A4")
+	(title_block
+		(title "mdrv")
+		(date "2024-07-13")
+		(rev "1")
+	)
 	(lib_symbols
 		(symbol "Amplifier_Current:AD8418"
 			(exclude_from_sim no)

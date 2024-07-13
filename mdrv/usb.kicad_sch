@@ -4,6 +4,11 @@
 	(generator_version "8.0")
 	(uuid "5e59b270-5611-4b0e-b22b-d7eef727b458")
 	(paper "A4")
+	(title_block
+		(title "mdrv")
+		(date "2024-07-13")
+		(rev "1")
+	)
 	(lib_symbols
 		(symbol "Connector:USB_B_Micro"
 			(pin_names

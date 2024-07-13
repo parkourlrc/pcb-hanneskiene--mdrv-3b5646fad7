@@ -4,6 +4,11 @@
 	(generator_version "8.0")
 	(uuid "c482a5b4-1fb1-48c5-a847-fa5081d4b3be")
 	(paper "A4")
+	(title_block
+		(title "mdrv")
+		(date "2024-07-13")
+		(rev "1")
+	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_01x06"
 			(pin_names

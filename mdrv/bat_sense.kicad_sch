@@ -4,6 +4,11 @@
 	(generator_version "8.0")
 	(uuid "b7d44de8-e28e-4f61-9b6b-c4e59b3300aa")
 	(paper "A4")
+	(title_block
+		(title "mdrv")
+		(date "2024-07-13")
+		(rev "1")
+	)
 	(lib_symbols
 		(symbol "Device:C"
 			(pin_numbers hide)
