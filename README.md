@@ -5,4 +5,7 @@
 - FW implementation very limited
 ## Specs
 - 48V DC max (80V Mosfets, 60V DCDC)
-- Hal/Spi Motor Sensor
+- Spi motor angle sensor
+- PPM input
+## Assembled PCB
+![Pcb](pcb2.png "PCB")
