@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20231120)
+	(version 20250114)
 	(generator "eeschema")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(uuid "d3238f01-ec4e-41b9-b5cd-d7726a118d9c")
 	(paper "A4")
 	(title_block
@@ -11,7 +11,9 @@
 	)
 	(lib_symbols
 		(symbol "Device:C"
-			(pin_numbers hide)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0.254)
 			)
@@ -84,7 +86,7 @@
 			(symbol "C_0_1"
 				(polyline
 					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
+						(xy -2.032 0.762) (xy 2.032 0.762)
 					)
 					(stroke
 						(width 0.508)
@@ -96,7 +98,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
 					)
 					(stroke
 						(width 0.508)
@@ -145,9 +147,12 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "Device:C_Polarized"
-			(pin_numbers hide)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0.254)
 			)
@@ -303,6 +308,7 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "power:+BATT"
 			(power)
@@ -380,7 +386,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0) (xy 0 2.54)
+						(xy 0 2.54) (xy 0.762 1.27)
 					)
 					(stroke
 						(width 0)
@@ -392,7 +398,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -406,7 +412,8 @@
 			(symbol "+BATT_1_1"
 				(pin power_in line
 					(at 0 0 90)
-					(length 0) hide
+					(length 0)
+					(hide yes)
 					(name "+BATT"
 						(effects
 							(font
@@ -423,6 +430,7 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "power:GND"
 			(power)
@@ -502,7 +510,8 @@
 			(symbol "GND_1_1"
 				(pin power_in line
 					(at 0 0 270)
-					(length 0) hide
+					(length 0)
+					(hide yes)
 					(name "GND"
 						(effects
 							(font
@@ -519,7 +528,29 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
+	)
+	(text "10u 1210 also available"
+		(exclude_from_sim no)
+		(at 201.676 83.566 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b81558d8-21fb-4e74-b324-18fb69932e0d")
+	)
+	(text "EKZN630ELL331MJ25S are 10mm 330u\nEKZN630ELL681MK30S are 12.5mm 680u"
+		(exclude_from_sim no)
+		(at 189.23 74.422 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dd588ab0-3fa1-4a1c-9d87-31d79e78b6ce")
 	)
 	(junction
 		(at 116.84 77.47)
@@ -944,27 +975,6 @@
 			(type default)
 		)
 		(uuid "ff66614c-5ebf-4933-a956-77bf72135eed")
-	)
-	(text "10u 1210 also available"
-		(exclude_from_sim no)
-		(at 201.676 83.566 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "b81558d8-21fb-4e74-b324-18fb69932e0d")
-	)
-	(text "EKZN630ELL331MJ25S are 10mm 330u\nEKZN630ELL681MK30S are 12.5mm 680u"
-		(exclude_from_sim no)
-		(at 189.23 74.422 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "dd588ab0-3fa1-4a1c-9d87-31d79e78b6ce")
 	)
 	(symbol
 		(lib_id "Device:C")
